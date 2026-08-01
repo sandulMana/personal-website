@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <title>Sandul Manage Website</title>
+</head>
+
+
+<body>
+
+    <nav>
+        <ul><a href="#home">Home</a></ul>
+        <ul><a href="#about">About</a></ul>
+        <ul><a href="#projects">Projects</a></ul>
+        <ul><a href="#experience">Experience</a></ul>
+        <ul><a href="#tools">Tools</a></ul>
+    </nav>
+
+    <div class="container" >
+        <section class="top-intro auto-show" id="home">
+            <div class="photo-wrapper">
+                <div class="stripe stripe-1"></div>
+                <div class="stripe stripe-2"></div>
+                <div class="stripe stripe-3"></div>
+                <div class="stripe stripe-4"></div>
+                <img src="assets/my-info/headshot-edited.png">
+            </div>
+
+            <div class="my-info">
+                <h1>Hi I'm Sandul Manage</h1>
+                <h2>CS | Business | Data Science @ UT Austin</h2>
+
+                <div class="connect">
+                    <a href="assets/my-info/Sandul Manage - Resume.pdf" target="_blank">
+                    <button class="resume-btn">
+                        <i class="fa-regular fa-circle-down"></i>
+                        <span>Resume</span>
+                    </button>
+                    </a>
+                    <a href="https://www.linkedin.com/in/sandul-manage" target="_blank"><i class="fa-brands fa-linkedin social"></i></a>
+                    <div class="copy-email-wrapper">
+                        <i class="fa-solid fa-envelope social" onclick="copyEmail()"></i>
+                        <span class="copy-tooltip" id="copy-tooltip"></span>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <div class="line"></div>
+
+        <section class="about-me auto-show" id="about">
+            <h1 class="section-header">About Me</h1>
+            <p>I'm a Computer Science student at UT Austin passionate about building software that is both practical and intelligent. My interests span <span class="highlight">full-stack software engineering</span>, <span class="highlight">data science</span>, and <span class="highlight">data analytics</span>, and I enjoy working at the intersection of these fields to create products that solve meaningful problems.</p>
+            <p>I love taking ideas from concept to deployment—designing interfaces, developing scalable applications, and using data to enhance user experiences.</p>
+            <p>I'm currently seeking opportunities where I can continue growing as a software engineer and contribute to impactful products.</p>
+        </section>
+
+        
+        <section class="projects auto-show" id="projects">
+            <h1 class="section-header">Projects</h1>
+            <div class="carousel">
+                <div class="carousel-viewport">
+                    <div class="carousel-track-container">
+                        <ul class="carousel-track">
+                            <li class="carousel-slide">
+                                <div class="project-card">
+                                    <div class="project-content">
+                                        <div class="project-title">
+                                            <img class="app-icon" src="assets/app-icons/hive.png">
+                                            <h1>Hive</h1>
+                                        </div>
+
+                                        <ul class="tags">
+                                            <li class="html">HTML</li>
+                                            <li class="css">CSS</li>
+                                            <li class="typescript">TypeScript</li>
+                                            <li class="react">React</li>
+                                            <li class="firebase">Firebase</li>
+                                        </ul>
+
+                                        <div class="summary">
+                                            <h2>A smarter way for UT Austin students to find active clubs that actually
+                                                match <span class="italics">their</span> interests.</h2>
+                                        </div>
+
+                                        <div>
+                                            <button class="extra-btns" data-video="https://www.youtube.com/embed/oQmqv33a0d8?si=z5mwr9nRdyJGULBH">
+                                                <i class="fa-regular fa-circle-play"></i>
+                                                <span>Demo</span>
+                                            </button>
+                                            <!-- <button class="extra-btns">
+                                                <i class="fa-brands fa-github"></i>
+                                                <span>Source</span>
+                                            </button> -->
+                                        </div>
+                                    </div>
+
+                                    <div class="phone-mockup">
+                                        <div class="phone-notch"></div>
+                                        <div class="phone-screen">
+                                            <img class="screen" src="assets/mockups/hive-screen.png"
+                                                alt="Hive app screenshot">
+                                        </div>
+                                        <div class="phone-button-left"></div>
+                                        <div class="phone-button-right"></div>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                            <li class="carousel-slide">
+                                <div class="project-card">
+                                    <div class="project-content">
+                                        <div class="project-title">
+                                            <img class="app-icon" src="assets/app-icons/connectFour.png">
+                                            <h1>Voice Connect 4</h1>
+                                        </div>
+
+                                        <ul class="tags">
+                                            <li class="python">Python</li>
+                                            <li class="pygame">Pygame</li>
+                                            <li class="speech-rec">Speech Recognition</li>
+                                        </ul>
+
+                                        <div class="summary">
+                                            <h2>Connect 4, reimagined for accessibility, players voice their move and
+                                                the board responds instantly.</h2>
+                                        </div>
+
+                                        <div>
+                                            <button class="extra-btns" data-video="https://www.youtube.com/embed/pnr9x8vvhLM?si=MVwZDkvrIfIb1P05">
+                                                <i class="fa-regular fa-circle-play"></i>
+                                                <span>Demo</span>
+                                            </button>
+                                            <!-- <button class="extra-btns">
+                                                <i class="fa-brands fa-github"></i>
+                                                <span>Source</span>
+                                            </button> -->
+                                        </div>
+
+                                    </div>
+                                    <div class="laptop-mockup">
+                                        <div class="laptop-screen">
+                                            <img src="assets/mockups/connectFour-screen.png"
+                                                alt="Voice Connect 4 screenshot">
+                                        </div>
+                                        <div class="laptop-base"></div>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                            <li class="carousel-slide">
+                                <div class="project-card">
+                                    <div class="project-content">
+                                        <div class="project-title">
+                                            <img class="app-icon" src="assets/app-icons/ecometer.png">
+                                            <h1>EcoMeter</h1>
+                                        </div>
+
+                                        <ul class="tags">
+                                            <li class="swift">Swift</li>
+                                            <li class="swiftui">SwiftUI</li>
+                                        </ul>
+
+                                        <div class="summary">
+                                            <h2>Translates donated textiles into visible environmental impact metrics:
+                                                water saved, CO2 reduced, trees preserved.</h2>
+                                        </div>
+
+                                        <div>
+                                            <button class="extra-btns" data-video="https://www.youtube.com/embed/DOLl_qn6R7U?si=oS3C6xXq6zljoPwa">
+                                                <i class="fa-regular fa-circle-play"></i>
+                                                <span>Demo</span>
+                                            </button>
+                                            <!-- <button class="extra-btns">
+                                                <i class="fa-brands fa-github"></i>
+                                                <span>Source</span>
+                                            </button> -->
+                                        </div>
+
+                                    </div>
+                                    <div class="phone-mockup">
+                                        <div class="phone-notch"></div>
+                                        <div class="phone-screen">
+                                            <img src="assets/mockups/ecometer-screen.png" alt="Ecometer app screenshot">
+                                        </div>
+                                        <div class="phone-button-left"></div>
+                                        <div class="phone-button-right"></div>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                            <li class="carousel-slide">
+                                <div class="project-card bc-card">
+                                    <div class="project-content">
+                                        <div class="project-title">
+                                            <img class="app-icon" src="assets/app-icons/bc.png">
+                                            <h1>BC Detectx</h1>
+                                        </div>
+
+                                        <ul class="tags two-rows">
+                                            <li class="R">R</li>
+                                            <li class="machine-learning">Machine Learning</li>
+                                            <li class="neural-network">Neural Network</li>
+                                            <li class="svm">SVM</li>
+                                            <li class="random-forest">Random Forest</li>
+                                            <li class="log-reg">Logistic Regression</li>
+                                        </ul>
+
+                                        <div class="summary">
+                                            <h2>A cost-effective and accessible alternative for breast cancer detection.
+                                            </h2>
+                                        </div>
+
+                                        <div>
+                                            <button class="extra-btns" data-video="https://www.youtube.com/embed/hErHBOuCqug?si=hs3SV9RqVbUudmBk">
+                                                <i class="fa-regular fa-circle-play"></i>
+                                                <span>Demo</span>
+                                            </button>
+                                            <!-- <button class="extra-btns">
+                                                <i class="fa-brands fa-github"></i>
+                                                <span>Source</span>
+                                            </button> -->
+                                        </div>
+
+                                    </div>
+                                    <div class="laptop-mockup">
+                                        <div class="laptop-screen">
+                                            <img id="bc-img" src="assets/mockups/bc-screen.png"
+                                                alt="BC DetectX screenshot">
+                                        </div>
+                                        <div class="laptop-base"></div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+
+
+                    </div>
+                </div>
+                <button class="carousel-button prev">&#10094;</button>
+                <button class="carousel-button next">&#10095;</button>
+                <div class="carousel-nav"></div>
+            </div>
+        </section>
+
+        <section class="experience" id="experience">
+            <h1 class="section-header" >Experience</h1>
+            <div class="timeline-wrapper">
+                <div class="timeline"></div>
+                <div class="timeline-item auto-show">
+                    <span class="dot lit current" ></span>
+                    <div class="exp-info">
+                        <img src="assets/logos/asce.jpeg"alt="acse-img" class="exp-logo">
+                        <div class="exp-info-text">
+                        <h3>ACSE Solutions</h3>
+                        <h4>SOFTWARE ENGINEERING INTERN</h4>
+                        <h5>July 2026 - Present • Remote</h5>
+                        <ul>
+                            <li>Currently contributing to ACSE Solutions - details to be added soon.</li>
+                        </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item auto-show">
+                    <span class="dot lit" ></span>
+                    <div class="exp-info">
+                        <img src="assets/logos/coreweave.jpeg"alt="coreweave-img" class="exp-logo">
+                        <div class="exp-info-text">
+                        <h3>CoreWeave</h3>
+                        <h4>DATA ANALYTICS CONSULTANT</h4>
+                        <h5>Jan 2026 - April 2026 • Austin, TX</h5>
+                        <ul>
+                            <li>Engineered dynamic TCO dashboard with interactive data visualizations, enabling instant competitor cost comparisons</li>
+                            <li>Researched 60+ data points across 3 major cloud competitors, benchmarking GPU, storage, and networking costs</li>
+                            <li>Authored a 15-page TCO report and developed a stakeholder presentation detailing the dashboard’s features/insights</li>
+                        </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item auto-show">
+                    <span class="dot lit" ></span>
+                    <div class="exp-info">
+                        <img src="assets/logos/hd.webp"alt="house-doctors-img" class="exp-logo">
+                        <div class="exp-info-text">
+                        <h3>House Doctors of Austin</h3>
+                        <h4>DATA ANALYTICS CONSULTANT</h4>
+                        <h5>Sep 2025 - Dec 2025 • Austin, TX</h5>
+                        <ul>
+                            <li>Implemented AI-powered receipt ingestion system to automate expense tracking with ~95% field-level accuracy</li>
+                            <li>Analyzed 12 competitors (6 local, 6 national), benchmarking offerings and value propositions to strengthen positioning</li>
+                            <li>Applied advanced NLP-based sentiment and aspect analysis to 80+ reviews, identifying service enhancements</li>
+                        </ul>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="timeline-item auto-show">
+                    <span class="dot lit" ></span>
+                    <div class="exp-info">
+                        <img src="assets/logos/xeynergy.jpeg"alt="xeynergy-img" class="exp-logo">
+                        <div class="exp-info-text">
+                        <h3>Xeynergy</h3>
+                        <h4>Software Development Intern</h4>
+                        <h5>August 2024 • Remote</h5>
+                        <ul>
+                            <li>Built anime recommendation application as a capstone project, applying a RESTful API design to reinforce learned skills</li>
+                            <li>Utilized Postman to test and debug API endpoints, ensuring reliable data retrieval and accurate response handling</li>
+                            <li>Practiced industry-standard version control with Git, managing changes throughout entire development process</li>
+                        </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+
+        <section class="tools" id="tools">
+            <h1 class="section-header">Tools</h1>
+            <div class="tiles-container">
+                <div class="tile"> <i class="fa-brands fa-java tool-icon" id="java-icon"></i> <h1 class="tool-name">Java</h1></div>
+                <div class="tile"> <i class="fa-brands fa-python tool-icon" id="python-icon"></i> <h1 class="tool-name">Python</h1></div>
+                <div class="tile"> <i class="fa-brands fa-r-project tool-icon" id="r-icon"></i> <h1 class="tool-name">R</h1></div>
+                <div class="tile"> <i class="fa-brands fa-html5 tool-icon" id="html-icon"></i> <h1 class="tool-name">HTML</h1></div>
+                <div class="tile"> <i class="fa-brands fa-css3-alt tool-icon" id="css-icon"></i> <h1 class="tool-name">CSS</h1></div>
+                <div class="tile"> <i class="fa-brands fa-js tool-icon" id="js-icon"></i> <h1 class="tool-name">JavaScript</h1></div>
+                <div class="tile"> <i class="fa-brands fa-react tool-icon" id="react-icon"></i> <h1 class="tool-name">React</h1></div>
+
+                <div class="tile"> <i class="fa-brands fa-swift tool-icon" id="swift-icon"></i> <h1 class="tool-name">Swift</h1></div>
+                <div class="tile"> <i class="fa-brands fa-swift tool-icon" id="swiftui-icon"></i> <h1 class="tool-name">SwiftUI</h1></div>
+                <div class="tile"> <i class="fa-brands fa-git-alt tool-icon" id="git-icon"></i> <h1 class="tool-name">Git</h1></div>
+                <div class="tile"> <i class="fa-brands fa-github tool-icon" id="github-icon"></i> <h1 class="tool-name">GitHub</h1></div>
+                <div class="tile"> <i class="fa-solid fa-bone tool-icon" id="fetchapi-icon"></i> <h1 class="tool-name">FetchAPI</h1></div>
+                <div class="tile"> <i class="fa-solid fa-gear tool-icon" id="restapi-icon"></i> <h1 class="tool-name">RestAPI</h1></div>
+                <div class="tile"> <i class="fa-brands fa-openai tool-icon" id="openai-icon"></i> <h1 class="tool-name">OpenAI</h1></div>
+
+                <div class="tile"> <i class="fa-brands fa-square-figma tool-icon" id="figma-icon"></i> <h1 class="tool-name">Figma</h1></div>
+                <div class="tile"> <i class="fa-solid fa-file-excel tool-icon" id="excel-icon"></i> <h1 class="tool-name">Excel</h1></div>
+                <div class="tile"> <i class="fa-solid fa-fire tool-icon" id="firebase-icon"></i> <h1 class="tool-name">Firebase</h1></div>
+               
+               
+                
+            </div>
+
+        </section>
+
+
+        <div class="filler">
+
+        </div>
+
+
+
+    </div>
+
+    <div class="video-modal" id="video-modal">
+    <div class="video-modal-content">
+        <button class="close-modal" id="close-modal">&times;</button>
+        <div class="video-wrapper">
+            <iframe id="demo-iframe" src="" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </div>
+</div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
