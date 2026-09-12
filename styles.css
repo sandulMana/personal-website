@@ -327,6 +327,21 @@ img {
     background:  #f14c9e;
 }
 
+.vite {
+    background: #C4B5FD;
+}
+
+.openai {
+    background: #8FE9CE;
+}
+
+.graphql {
+    background: #F2A0D8;
+}
+.javascript {
+    background: #FFE08A;
+}
+
 .summary {
     width: 80%;
 }
@@ -444,6 +459,14 @@ img {
 .laptop-screen img {
     width: 85%;
     height: 95%;
+    border-radius: 4px;
+    display: block;
+    background: #fff;
+}
+
+.laptop-screen .aniblend-screen {
+    width: 100%;
+    height: 100%;
     border-radius: 4px;
     display: block;
     background: #fff;
@@ -609,10 +632,14 @@ img {
     padding: 0;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 3rem;
+    margin-bottom: 5rem;
     width: 100%;
-    height: 180px;
+    height: auto;
 
+}
+
+.timeline-item ul {
+    margin-bottom: 1rem;
 }
 
 .dot {
@@ -763,6 +790,13 @@ img {
 .tile:hover #figma-icon     { color: #a259ff; }
 .tile:hover #excel-icon     { color: #217346; }
 .tile:hover #firebase-icon  { color: #ffca28; }
+.tile:hover #sql-icon        { color: #4479a1; }
+.tile:hover #typescript-icon { color: #3178c6; }
+.tile:hover #nodejs-icon     { color: #339933; }
+.tile:hover #nextjs-icon     { color: #ffffff; }
+.tile:hover #express-icon    { color: #ffffff; }
+.tile:hover #graphql-icon    { color: #e10098; }
+.tile:hover #vite-icon       { color: #646cff; }
 
 a:hover, button:hover {
     cursor: pointer;
