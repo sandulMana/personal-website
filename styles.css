@@ -773,33 +773,57 @@ img {
     margin-top: 0;
 }
 
-.tile:hover #java-icon      { color: #f89820; }
-.tile:hover #python-icon    { color: #e5ee7c; }
-.tile:hover #r-icon         { color: #276dc3; }
-.tile:hover #html-icon      { color: #e34f26; }
-.tile:hover #css-icon       { color: #1572b6; }
-.tile:hover #js-icon        { color: #f7df1e; }
-.tile:hover #react-icon     { color: #61dafb; }
-.tile:hover #swift-icon     { color: #f05138; }
-.tile:hover #swiftui-icon   { color: #3878f0; }
-.tile:hover #git-icon       { color: #f05032; }
-.tile:hover #github-icon    { color: #ffffff; }
-.tile:hover #fetchapi-icon  { color: #a56a4c; }
-.tile:hover #restapi-icon   { color:rgb(212, 96, 189); }
-.tile:hover #openai-icon    { color: #10a37f; }
-.tile:hover #figma-icon     { color: #a259ff; }
-.tile:hover #excel-icon     { color: #217346; }
-.tile:hover #firebase-icon  { color: #ffca28; }
-.tile:hover #sql-icon        { color: #4479a1; }
-.tile:hover #typescript-icon { color: #3178c6; }
-.tile:hover #nodejs-icon     { color: #339933; }
-.tile:hover #nextjs-icon     { color: #ffffff; }
-.tile:hover #express-icon    { color: #ffffff; }
-.tile:hover #graphql-icon    { color: #e10098; }
-.tile:hover #vite-icon       { color: #646cff; }
+.tile:hover #java-icon              { color: #f89820; }
+.tile:hover #python-icon            { color: #e5ee7c; }
+.tile:hover #typescript-icon        { color: #3178c6; }
+.tile:hover #js-icon                { color: #f7df1e; }
+.tile:hover #c-icon                 { color: #659ad2; }
+.tile:hover #sql-icon               { color: #4479a1; }
+.tile:hover #swift-icon             { color: #f05138; }
+.tile:hover #r-icon                 { color: #276dc3; }
+.tile:hover #html-icon              { color: #e34f26; }
+.tile:hover #css-icon               { color: #1572b6; }
+
+
+.tile:hover #react-icon             { color: #61dafb; }
+.tile:hover #reactnative-icon       { color: #61dafb; }
+.tile:hover #nodejs-icon            { color: #339933; }
+.tile:hover #nextjs-icon            { color: #ffffff; }
+.tile:hover #express-icon           { color: #ffffff; }
+.tile:hover #expo-icon              { color: #ffffff; }
+.tile:hover #vite-icon              { color: #646cff; }
+.tile:hover #pywebview-icon         { color: #3776ab; }
+.tile:hover #swiftui-icon           { color: #3878f0; }
+.tile:hover #git-icon               { color: #f05032; }
+.tile:hover #github-icon            { color: #ffffff; }
+.tile:hover #linux-icon             { color: #fcc624; }
+.tile:hover #figma-icon             { color: #a259ff; }
+.tile:hover #excel-icon             { color: #217346; }
+
+
+.tile:hover #cloudflareworkers-icon { color: #f38020; }
+.tile:hover #cloudflared1-icon      { color: #fbad41; }
+.tile:hover #firebase-icon          { color: #ffca28; }
+.tile:hover #supabase-icon          { color: #3ecf8e; }
+.tile:hover #vercel-icon            { color: #ffffff; }
+.tile:hover #restapi-icon           { color: rgb(212, 96, 189); }
+.tile:hover #graphql-icon           { color: #e10098; }
+.tile:hover #openai-icon            { color: #10a37f; }
+.tile:hover #fetchapi-icon          { color: #a56a4c; }
 
 a:hover, button:hover {
     cursor: pointer;
+}
+
+.tool-name {
+    text-align: center;
+}
+
+#cloudflareworkers-icon + .tool-name,
+#cloudflared1-icon + .tool-name,
+#reactnative-icon + .tool-name {
+    font-size: 0.85rem;
+    line-height: 1.2;
 }
 
 .copy-email-wrapper {
